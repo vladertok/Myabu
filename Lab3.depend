@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1764688866 source:c:\vladts\tmp\git\lab3\area_calculator.cpp
+	"area_calculator.h"
+
+1764689017 c:\vladts\tmp\git\lab3\area_calculator.h
+
+1764688690 source:c:\vladts\tmp\git\lab3\main.cpp
+	<iostream>
+	"area_calculator.h"
+

@@ -32,6 +32,8 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="area_calculator.cpp" />
+		<Unit filename="area_calculator.h" />
 		<Unit filename="main.cpp" />
 		<Extensions />
 	</Project>
